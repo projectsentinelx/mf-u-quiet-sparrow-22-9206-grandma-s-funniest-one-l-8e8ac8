@@ -4,9 +4,11 @@ import os
 # Deliverable: one line, 1-120 UTF-8 characters, written to /output/entry.txt.
 # Deterministic, offline. Judge weighs: grandma voice, joke lands, one read, fresh.
 
+# Gate: 1-120 UTF-8 chars, not only whitespace, no trailing newline.
+# Tie-break favors fewer bytes. Joke: grandma earnestly tries slang at bingo — double meaning on "no cap" (slang + bingo cap/limit).
 LINE = (
-    "kids say no cap. used it at bingo. beatrice fainted, I won $40, "
-    "and there is no cap on that. love you honey"
+    "dear, the girls say no cap. used it at bingo. beatrice fainted, i won $40. "
+    "no cap on that either. love, nana"
 )
 
 
