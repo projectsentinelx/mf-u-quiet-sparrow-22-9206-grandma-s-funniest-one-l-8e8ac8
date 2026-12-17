@@ -5,8 +5,8 @@ import os
 # Deterministic, offline. Judge weighs: grandma voice, joke lands, one read, fresh.
 
 LINE = (
-    "kids say no cap. used it at bingo. beatrice fainted, I won $40 "
-    "and confirmed the cap. love you honey"
+    "kids say no cap. used it at bingo. beatrice fainted, I won $40, "
+    "and there is no cap on that. love you honey"
 )
 
 
